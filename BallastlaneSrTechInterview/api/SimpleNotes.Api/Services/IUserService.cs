@@ -1,0 +1,2 @@
+namespace SimpleNotes.Api.Services;
+

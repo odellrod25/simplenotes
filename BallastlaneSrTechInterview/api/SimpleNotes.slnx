@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SimpleNotes.Api/SimpleNotes.Api.csproj" />
+  <Project Path="SimpleNotes.Tests/SimpleNotes.Tests.csproj" />
+</Solution>
